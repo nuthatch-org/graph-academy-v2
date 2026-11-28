@@ -12,7 +12,7 @@
  */
 export const SUPPORT = {
   repo: 'https://github.com/nuthatch-org/graph-support',
-  discord: 'https://discord.gg/CQewvyJ69Y',
+  discord: 'https://discord.gg/p9Xc45txWa',
 } as const;
 
 /** A worked case in the archive. `was` is what it actually turned out to be. */
